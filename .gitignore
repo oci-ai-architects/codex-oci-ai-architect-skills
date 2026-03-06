@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# OCI credentials (NEVER commit)
+*.pem
+*.key
+config
+~/.oci/
+
+# ADB wallets (NEVER commit)
+Wallet_*/
+*.zip
+*.ora
+*.p12
+
+# Client work (confidential)
+clients/*/deliverables/
+clients/*/notes/
+clients/*/docs/
+clients/*/SOLUTION-DESIGN.md
+clients/*/.private/
+.private/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Temp
+*.tmp
+*.bak
+temp/
+tmp/
